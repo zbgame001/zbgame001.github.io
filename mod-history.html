@@ -113,8 +113,12 @@
     padding:0 16px calc(32px + env(safe-area-inset-bottom, 0px));
   }
 
+  .history-stack{
+    opacity:0;
+  }
+
   .history-stack.is-ready{
-    animation:rise-in 3s cubic-bezier(.1,1,.3,1) both;
+    animation:rise-in .62s cubic-bezier(.22,1,.36,1) both;
   }
 
   @keyframes rise-in{
@@ -211,6 +215,7 @@
   }
 
   @media (prefers-reduced-motion: reduce){
+    .history-stack{ opacity:1; }
     .history-stack.is-ready{ animation:none; }
     .ver-btn{ transition:none; }
   }
